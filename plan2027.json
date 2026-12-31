@@ -62,6 +62,26 @@
   }
  },
  {
+  "id": "2027-01-01-13",
+  "fecha": "2027-01-01",
+  "hora": "13:00",
+  "activo": true,
+  "titulo": "Su año comercial en cuatro puertas",
+  "instagram": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/puertas.mp4",
+   "video_url_respaldo": "https://oantiguabidevsolutions.github.io/bidev-campana-medios/m2027/puertas.mp4",
+   "cover_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/puertas_portada.jpg",
+   "caption": "Su año comercial en cuatro puertas:\n\n1. Metas y rutas: cuánto vender y a quién visitar.\n2. Clientes sin compra: quién dejó de pedir y desde cuándo.\n3. Precios e inventario: qué falta y a cómo está la competencia.\n4. Cobros y cierre: quién le debe antes de diciembre.\n\n¿Por cuál empieza usted? Escriba el número en los comentarios.\n\nReserve una demostración: www.bi-devsolutions.com\n\n#TFINSIGHT #Ventas #EquiposDeCampo #BIDEVSolutions #RepúblicaDominicana"
+  },
+  "linkedin": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/puertas.mp4",
+   "title": "Su año comercial en cuatro puertas",
+   "commentary": "Muchos planes comerciales se hacen en enero y se revisan en diciembre.\n\nFunciona mejor darle una prioridad a cada trimestre:\n\n• Primero, metas y rutas: cuánto vender, por zona y vendedor, y a quién visitar.\n• Segundo, clientes sin compra: quién dejó de pedir y desde cuándo.\n• Tercero, precios e inventario: qué falta en el punto de venta y a cómo está la competencia.\n• Cuarto, cobros y cierre: quién le debe antes de diciembre.\n\nTodo se mide siempre. La prioridad ayuda a decidir dónde poner la energía del equipo.\n\n¿Qué le pondría usted a cada trimestre?\n\nwww.bi-devsolutions.com\n\n#GestiónComercial #Ventas #Planificación #TFINSIGHT"
+  }
+ },
+ {
   "id": "2027-01-03-09",
   "fecha": "2027-01-02",
   "hora": "09:00",
@@ -99,6 +119,100 @@
    "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/distribuidores.mp4",
    "title": "Distribuidores: su operación sale a la calle",
    "commentary": "Hay una lista que casi ningún distribuidor revisa a mitad de mes: la de los clientes que todavía no han comprado.\n\nA fin de mes ya es historia. A mitad de mes es una lista de llamadas.\n\nTF-INSIGHT compara la venta con el objetivo por zona, producto y vendedor, y muestra qué clientes no han comprado y qué visitas siguen pendientes.\n\n¿En qué momento del mes revisa usted esa lista?\n\nwww.bi-devsolutions.com\n\n#Distribución #GestiónComercial #Indicadores #TFINSIGHT"
+  }
+ },
+ {
+  "id": "2027-01-02-09",
+  "fecha": "2027-01-04",
+  "hora": "09:00",
+  "activo": true,
+  "titulo": "El reporte de las ocho",
+  "instagram": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reporte8.mp4",
+   "video_url_respaldo": "https://oantiguabidevsolutions.github.io/bidev-campana-medios/m2027/reporte8.mp4",
+   "cover_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reporte8_portada.jpg",
+   "caption": "Son las 8:00. Usted va por el primer café y el reporte ya llegó.\n\nNadie copió datos. Nadie pegó tablas. Nadie se quedó el domingo armándolo.\n\nAsí trabaja un reporte automático: toma los datos, los ordena y llega a la hora que usted decide.\n\n¿Qué reporte quisiera recibir solo? Cuéntenos en los comentarios.\n\nSolicite una consulta: www.bi-devsolutions.com\n\n#Automatización #Reportes #PowerBI #BIDEVSolutions #RepúblicaDominicana"
+  },
+  "linkedin": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reporte8.mp4",
+   "title": "El reporte de las ocho",
+   "commentary": "¿Cuántas horas de su lunes se van en armar un reporte que ya armó la semana pasada?\n\nLos pasos casi siempre son los mismos: descargar, copiar, pegar, revisar y enviar. Por eso se pueden automatizar.\n\nCon el proceso automatizado, el Dashboard se actualiza y el resumen llega a la hora que usted define. Su equipo empieza el día analizando, con los datos ya listos.\n\nUn buen primer candidato es el reporte que se repite cada semana y siempre lleva el mismo formato.\n\n¿Cuál sería el suyo?\n\nwww.bi-devsolutions.com\n\n#Automatización #PowerBI #InteligenciaDeNegocios #Productividad"
+  }
+ },
+ {
+  "id": "2027-01-02-13",
+  "fecha": "2027-01-04",
+  "hora": "13:00",
+  "activo": true,
+  "titulo": "Haga la lista de lo repetitivo",
+  "instagram": {
+   "tipo": "imagen",
+   "image_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/lista.jpg",
+   "caption": "Copiar, pegar, digitar, enviar. Otra vez.\n\nAntes de automatizar, haga una lista. Durante una semana, anote:\n\n1. Qué tarea es.\n2. Cuántas veces la hace.\n3. Cuántos minutos toma.\n\nMultiplique y ordene. La que más minutos sume es la primera que conviene automatizar.\n\nGuarde esta publicación y compártala con su equipo.\n\nwww.bi-devsolutions.com\n\n#Automatización #Productividad #Procesos #BIDEVSolutions #RepúblicaDominicana"
+  },
+  "linkedin": {
+   "tipo": "imagen",
+   "image_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/lista.jpg",
+   "commentary": "La automatización empieza con papel y lápiz.\n\nPida a su equipo que anote, durante una semana, cada tarea que repite: cuál es, cuántas veces la hace y cuántos minutos le toma.\n\nUn ejemplo: 15 minutos, tres veces al día, cinco días a la semana. Son casi cuatro horas semanales en una sola tarea.\n\nCon esa lista, la decisión de por dónde empezar se toma con números.\n\n¿Qué tarea estaría de primera en su lista?\n\nwww.bi-devsolutions.com\n\n#Automatización #MejoraDeProcesos #Productividad #BIDEVSolutions"
+  }
+ },
+ {
+  "id": "2027-01-07-13",
+  "fecha": "2027-01-05",
+  "hora": "09:00",
+  "activo": true,
+  "titulo": "Día 20: ¿quién llega a la meta?",
+  "instagram": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/meta.mp4",
+   "video_url_respaldo": "https://oantiguabidevsolutions.github.io/bidev-campana-medios/m2027/meta.mp4",
+   "cover_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/meta_portada.jpg",
+   "caption": "Día 20 del mes. ¿Quién llega a la meta?\n\nDos zonas van bien. Dos necesitan ayuda hoy, cuando todavía se puede corregir.\n\nTF-INSIGHT compara la venta con el objetivo por zona, producto y vendedor, para que usted sepa dónde actuar antes del cierre.\n\n¿Qué día del mes revisa usted el avance? Escríbalo en los comentarios.\n\nReserve una demostración: www.bi-devsolutions.com\n\n#Ventas #MetasDeVentas #TFINSIGHT #BIDEVSolutions #RepúblicaDominicana"
+  },
+  "linkedin": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/meta.mp4",
+   "title": "Día 20: ¿quién llega a la meta?",
+   "commentary": "El día 20 ya pasó cerca del 65 % del mes. Es una buena referencia para revisar las metas.\n\nUna zona que va por 71 % lleva buen ritmo. Una que va por 41 % necesita apoyo ahora: más visitas, un producto en falta o clientes que dejaron de comprar.\n\nEl mismo dato, visto el día 31, solo sirve para explicar lo que pasó.\n\nTF-INSIGHT compara la venta con el objetivo por zona, producto y vendedor, para que la conversación ocurra a tiempo.\n\n¿Cada cuánto revisa usted el avance con su equipo?\n\nwww.bi-devsolutions.com\n\n#GestiónComercial #Ventas #Indicadores #TFINSIGHT"
+  }
+ },
+ {
+  "id": "2027-01-09-13",
+  "fecha": "2027-01-05",
+  "hora": "13:00",
+  "activo": true,
+  "titulo": "Cómo armar la ruta de una semana",
+  "instagram": {
+   "tipo": "imagen",
+   "image_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/semana.jpg",
+   "caption": "Una buena semana de ruta se arma en tres pasos:\n\n1. Agrupe: una zona por día.\n2. Ordene: primero los clientes que más compran o más tiempo llevan sin visita.\n3. Reserve: deje el viernes con espacio para imprevistos.\n\nGuarde esta publicación para planificar la próxima semana.\n\nwww.bi-devsolutions.com\n\n#RutaDeVentas #EquiposDeCampo #TFINSIGHT #BIDEVSolutions #RepúblicaDominicana"
+  },
+  "linkedin": {
+   "tipo": "imagen",
+   "image_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/semana.jpg",
+   "commentary": "Muchos vendedores pasan más tiempo en el vehículo que frente al cliente. Con frecuencia, la causa está en cómo se arma la ruta.\n\nTres reglas sencillas ayudan:\n\n• Agrupar por zona: un sector por día reduce los cruces de ciudad.\n• Ordenar por prioridad: primero quienes más compran o llevan más tiempo sin visita.\n• Reservar espacio: una semana llena al 100 % se rompe con el primer imprevisto.\n\n¿Cómo organiza hoy la ruta de su equipo?\n\nwww.bi-devsolutions.com\n\n#EquiposDeCampo #GestiónComercial #Rutas #TFINSIGHT"
+  }
+ },
+ {
+  "id": "2027-01-06-09",
+  "fecha": "2027-01-06",
+  "hora": "09:00",
+  "activo": true,
+  "titulo": "Tres regalos para una empresa ordenada",
+  "instagram": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reyes.mp4",
+   "video_url_respaldo": "https://oantiguabidevsolutions.github.io/bidev-campana-medios/m2027/reyes.mp4",
+   "cover_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reyes_portada.jpg",
+   "caption": "Tres regalos para una empresa ordenada:\n\n1. Datos claros: un solo número, igual para todos.\n2. Procesos simples: menos pasos y menos errores.\n3. Tiempo para pensar: lo repetitivo se hace solo.\n\n¿Cuál abriría usted primero? Escriba 1, 2 o 3 en los comentarios.\n\nFeliz Día de Reyes.\n\nwww.bi-devsolutions.com\n\n#DíaDeReyes #Empresas #BIDEVSolutions #RepúblicaDominicana"
+  },
+  "linkedin": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reyes.mp4",
+   "title": "Tres regalos para una empresa ordenada",
+   "commentary": "Si pudiera pedir tres regalos para su empresa este año, le sugerimos estos:\n\n• Datos claros, para que ventas, finanzas y operaciones hablen del mismo número.\n• Procesos simples, para que el trabajo avance sin tantas aprobaciones ni correos.\n• Tiempo para pensar, porque las tareas repetitivas ya se hacen solas.\n\n¿Cuál abriría usted primero?\n\nFeliz Día de Reyes de parte de BI-DEV Solutions.\n\nwww.bi-devsolutions.com\n\n#DíaDeReyes #TransformaciónDigital #Liderazgo #BIDEVSolutions"
   }
  }
 ]
