@@ -1,0 +1,104 @@
+[
+ {
+  "id": "2026-12-29-09",
+  "fecha": "2026-12-31",
+  "hora": "09:00",
+  "activo": true,
+  "titulo": "El flujo de caja en una pantalla",
+  "instagram": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/flujo.mp4",
+   "video_url_respaldo": "https://oantiguabidevsolutions.github.io/bidev-campana-medios/m2027/flujo.mp4",
+   "cover_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/flujo_portada.jpg",
+   "caption": "La nómina siempre sale a tiempo. El pago de su cliente, no siempre.\n\nSi nadie mira ese intervalo, la semana difícil llega sin avisar. Con un Dashboard financiero usted la ve con semanas de anticipación.\n\n¿Con cuánto tiempo ve usted su flujo de caja? Cuéntenos en los comentarios.\n\nSolicite una consulta: www.bi-devsolutions.com\n\n#FlujoDeCaja #Finanzas #PowerBI #BIDEVSolutions #RepúblicaDominicana"
+  },
+  "linkedin": {
+   "tipo": "documento",
+   "document_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/flujo.pdf",
+   "title": "Su flujo de caja en una pantalla",
+   "commentary": "Vender mucho y tener efectivo son dos cosas distintas.\n\nUsted factura hoy, paga la nómina el viernes y cobra dentro de un mes. Si nadie mira ese intervalo, la semana difícil llega sin avisar.\n\nEn este documento mostramos cómo verlo en una sola pantalla: lo que entra, lo que sale y la semana en que el saldo no alcanza.\n\n¿Con cuántas semanas de anticipación ve usted su flujo de caja?\n\nSolicite una consulta: www.bi-devsolutions.com\n\n#FlujoDeCaja #Finanzas #PowerBI #InteligenciaDeNegocios"
+  }
+ },
+ {
+  "id": "2026-12-31-13",
+  "fecha": "2026-12-31",
+  "hora": "13:00",
+  "activo": true,
+  "titulo": "Una fecha, una columna",
+  "instagram": {
+   "tipo": "imagen",
+   "image_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/fecha.jpg",
+   "caption": "Se ve como una fecha, pero Excel la lee como texto.\n\nPor eso el filtro no agrupa por mes, el gráfico sale en desorden y la resta de días da error.\n\n1. Revise: =ESNUMERO(A2) da FALSO cuando es texto.\n2. Corrija: Datos, Texto en columnas, Fecha, y elija el orden: DMA.\n3. Cuide: las notas, como “pendiente”, van en otra columna.\n\nGuarde esta publicación para su próximo reporte.\n\nwww.bi-devsolutions.com\n\n#Excel #TipsDeExcel #Datos #BIDEVSolutions #RepúblicaDominicana"
+  },
+  "linkedin": {
+   "tipo": "imagen",
+   "image_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/fecha.jpg",
+   "commentary": "Muchos reportes fallan por una sola columna: la de las fechas.\n\n“05.01.27”, “01/13/2027” o “5/1 pend.” parecen fechas, pero Excel las guarda como texto. Entonces el Dashboard no agrupa por mes y nadie entiende por qué faltan ventas.\n\nTres pasos antes de armar el próximo reporte:\n\n1. Revisar con =ESNUMERO(A2). Si da FALSO, es texto.\n2. Corregir con Datos, Texto en columnas, Fecha, y elegir el orden DMA.\n3. Dejar las notas en una columna aparte.\n\n¿Cuál es el formato de fecha más raro que ha encontrado en un archivo?\n\nwww.bi-devsolutions.com\n\n#Excel #PowerBI #CalidadDeDatos #BIDEVSolutions"
+  }
+ },
+ {
+  "id": "2027-01-01-09",
+  "fecha": "2027-01-01",
+  "hora": "09:00",
+  "activo": true,
+  "titulo": "La primera ruta del día",
+  "instagram": {
+   "tipo": "carrusel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/ruta_1.jpg",
+    "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/ruta_2.jpg",
+    "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/ruta_3.jpg",
+    "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/ruta_4.jpg",
+    "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/ruta_5.jpg",
+    "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/ruta_6.jpg"
+   ],
+   "caption": "La primera ruta del día se gana antes de encender el motor.\n\nCuatro hábitos para salir mejor:\n\n1. Salga con la lista hecha.\n2. Mire antes de hablar.\n3. Anote en el momento.\n4. Cierre con un próximo paso.\n\nEtiquete a esa persona de su equipo que sale a la calle todos los días.\n\nReserve una demostración: www.bi-devsolutions.com\n\n#TFINSIGHT #EquiposDeCampo #Ventas #BIDEVSolutions #RepúblicaDominicana"
+  },
+  "linkedin": {
+   "tipo": "documento",
+   "document_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/ruta.pdf",
+   "title": "La primera ruta del día",
+   "commentary": "Un equipo de campo trabaja solo la mayor parte del día. Por eso sus hábitos pesan tanto.\n\nEstos cuatro cambian una jornada completa:\n\n• Salir con la lista hecha: a quién visitar, en qué orden y qué quedó pendiente.\n• Mirar antes de hablar: estante, precio y faltantes son el mejor argumento de venta.\n• Anotar en el momento: lo que se deja para la noche se olvida o se confunde.\n• Cerrar con un próximo paso: una fecha, un pedido o una llamada.\n\nGracias a quienes venden, visitan y entregan todos los días.\n\n¿Cuál de los cuatro le cuesta más a su equipo?\n\nwww.bi-devsolutions.com\n\n#EquiposDeCampo #GestiónComercial #Ventas #TFINSIGHT"
+  }
+ },
+ {
+  "id": "2027-01-03-09",
+  "fecha": "2027-01-02",
+  "hora": "09:00",
+  "activo": true,
+  "titulo": "Consumo masivo: el consumidor decide aquí",
+  "instagram": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/consumo.mp4",
+   "video_url_respaldo": "https://oantiguabidevsolutions.github.io/bidev-campana-medios/m2027/consumo.mp4",
+   "cover_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/consumo_portada.jpg",
+   "caption": "El consumidor decide frente a la góndola. Ahí compiten su precio, su presencia y la oferta de al lado.\n\n¿Qué está pasando hoy en sus puntos de venta?\n\nTF-INSIGHT reúne precios, ofertas y existencias con evidencia desde la tienda, para que usted ajuste mientras la venta todavía está en juego.\n\nCompártalo con su supervisor.\n\nwww.bi-devsolutions.com\n\n#ConsumoMasivo #Precios #TFINSIGHT #BIDEVSolutions #RepúblicaDominicana"
+  },
+  "linkedin": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/consumo.mp4",
+   "title": "Consumo masivo: el consumidor decide aquí",
+   "commentary": "Su competencia bajó el precio el lunes. Si usted se entera el viernes, ya perdió una semana.\n\nEn consumo masivo, el precio, la presencia y la oferta de al lado cambian todos los días. TF-INSIGHT permite que el equipo los registre desde la tienda, con foto, y que usted compare su marca con la competencia cliente por cliente.\n\n¿Cuánto tarda en su empresa una alerta de precio en llegar a quien decide?\n\nwww.bi-devsolutions.com\n\n#ConsumoMasivo #TradeMarketing #Precios #TFINSIGHT"
+  }
+ },
+ {
+  "id": "2027-01-07-09",
+  "fecha": "2027-01-03",
+  "hora": "09:00",
+  "activo": true,
+  "titulo": "Distribuidores: su operación sale a la calle",
+  "instagram": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/distribuidores.mp4",
+   "video_url_respaldo": "https://oantiguabidevsolutions.github.io/bidev-campana-medios/m2027/distribuidores.mp4",
+   "cover_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/distribuidores_portada.jpg",
+   "caption": "Al cierre del mes, ¿cuántos clientes no le compraron?\n\nTF-INSIGHT compara la venta con el objetivo por zona, producto y vendedor. También le muestra qué clientes no han comprado y qué visitas siguen pendientes.\n\nAsí usted corrige el rumbo antes del cierre.\n\nPida un ejemplo de su rubro: www.bi-devsolutions.com\n\n#Distribuidores #Ventas #TFINSIGHT #BIDEVSolutions #RepúblicaDominicana"
+  },
+  "linkedin": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/distribuidores.mp4",
+   "title": "Distribuidores: su operación sale a la calle",
+   "commentary": "Hay una lista que casi ningún distribuidor revisa a mitad de mes: la de los clientes que todavía no han comprado.\n\nA fin de mes ya es historia. A mitad de mes es una lista de llamadas.\n\nTF-INSIGHT compara la venta con el objetivo por zona, producto y vendedor, y muestra qué clientes no han comprado y qué visitas siguen pendientes.\n\n¿En qué momento del mes revisa usted esa lista?\n\nwww.bi-devsolutions.com\n\n#Distribución #GestiónComercial #Indicadores #TFINSIGHT"
+  }
+ }
+]
