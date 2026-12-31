@@ -37,6 +37,26 @@
   }
  },
  {
+  "id": "2026-12-31-18",
+  "fecha": "2026-12-31",
+  "hora": "18:00",
+  "activo": true,
+  "titulo": "¡Feliz 2027!",
+  "instagram": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/feliz2027.mp4",
+   "video_url_respaldo": "https://oantiguabidevsolutions.github.io/bidev-campana-medios/m2027/feliz2027.mp4",
+   "cover_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/feliz2027_portada.jpg",
+   "caption": "Este año, su equipo lo dio todo. Y cada esfuerzo dejó algo construido.\n\nQue el 2027 llegue con metas claras, buenas decisiones y más tiempo para los suyos.\n\nGracias a nuestros clientes, aliados y amigos por acompañarnos.\n\n¿Cuál es su meta para el 2027? Cuéntenos en los comentarios.\n\n¡Feliz 2027! Le desea BI-DEV Solutions.\n\n#Feliz2027 #AñoNuevo #Empresas #BIDEVSolutions #RepúblicaDominicana"
+  },
+  "linkedin": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/feliz2027.mp4",
+   "title": "¡Feliz 2027!",
+   "commentary": "Detrás de cada resultado de este año hubo personas que se quedaron un rato más, resolvieron un imprevisto y sacaron el trabajo adelante.\n\nA esos equipos, y a quienes los dirigen: gracias y felicidades.\n\nQue el 2027 llegue con metas claras, buenas decisiones y más tiempo para los suyos.\n\nGracias a nuestros clientes y aliados por la confianza.\n\n¿Qué le gustaría lograr con su equipo este nuevo año?\n\n¡Feliz 2027! Le desea BI-DEV Solutions.\n\n#Feliz2027 #Liderazgo #Equipos #BIDEVSolutions"
+  }
+ },
+ {
   "id": "2027-01-01-09",
   "fecha": "2027-01-01",
   "hora": "09:00",
