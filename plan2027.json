@@ -37,9 +37,29 @@
   }
  },
  {
-  "id": "2026-12-31-18",
+  "id": "2026-12-31-20",
   "fecha": "2026-12-31",
-  "hora": "18:00",
+  "hora": "20:00",
+  "activo": true,
+  "titulo": "Del papel al 2027",
+  "instagram": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/papel2027.mp4",
+   "video_url_respaldo": "https://oantiguabidevsolutions.github.io/bidev-campana-medios/m2027/papel2027.mp4",
+   "cover_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/papel2027_portada.jpg",
+   "caption": "Este año, muchas empresas dieron un gran paso: dejaron el papel y empezaron a trabajar con datos. 💙\n\nGracias a cada cliente que confió, a cada aliado que sumó y a cada amigo que nos recomendó.\n\nQue el 2027 les traiga salud, paz y mucho éxito. ¡Feliz año nuevo! ✨\n\n#BIDEVSolutions #Feliz2027 #TransformaciónDigital #Gracias"
+  },
+  "linkedin": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/papel2027.mp4",
+   "title": "Del papel al 2027",
+   "commentary": "Detrás de cada transformación digital hay personas que decidieron dar el paso.\n\nEste año tuvimos el privilegio de acompañar a varias de ellas. Gracias a nuestros clientes por su confianza, a nuestros aliados por su talento y a los amigos que nos recomendaron.\n\nQue el 2027 les traiga salud, paz y mucho éxito.\n\n¡Feliz año nuevo! Les desea BI-DEV Solutions."
+  }
+ },
+ {
+  "id": "2026-12-31-18",
+  "fecha": "2027-01-01",
+  "hora": "09:00",
   "activo": true,
   "titulo": "¡Feliz 2027!",
   "instagram": {
@@ -54,31 +74,6 @@
    "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/feliz2027.mp4",
    "title": "¡Feliz 2027!",
    "commentary": "Ninguna empresa se arma sola.\n\nDetrás de cada proyecto de este año hubo un cliente que confió, un aliado que respondió y un amigo que nos recomendó.\n\nCada uno es una pieza. Y sin usted, no estaríamos completos.\n\nGracias por todo su apoyo. Le deseamos un excelente año, con salud, paz y muchos logros para usted, su familia y su equipo.\n\n¿A quién le gustaría agradecerle este año?\n\n¡Feliz 2027! Le desea BI-DEV Solutions.\n\n#Feliz2027 #Gracias #Clientes #BIDEVSolutions"
-  }
- },
- {
-  "id": "2027-01-01-09",
-  "fecha": "2027-01-01",
-  "hora": "09:00",
-  "activo": true,
-  "titulo": "La primera ruta del día",
-  "instagram": {
-   "tipo": "carrusel",
-   "image_urls": [
-    "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/ruta_1.jpg",
-    "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/ruta_2.jpg",
-    "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/ruta_3.jpg",
-    "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/ruta_4.jpg",
-    "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/ruta_5.jpg",
-    "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/ruta_6.jpg"
-   ],
-   "caption": "La primera ruta del día se gana antes de encender el motor.\n\nCuatro hábitos para salir mejor:\n\n1. Salga con la lista hecha.\n2. Mire antes de hablar.\n3. Anote en el momento.\n4. Cierre con un próximo paso.\n\nEtiquete a esa persona de su equipo que sale a la calle todos los días.\n\nReserve una demostración: www.bi-devsolutions.com\n\n#TFINSIGHT #EquiposDeCampo #Ventas #BIDEVSolutions #RepúblicaDominicana"
-  },
-  "linkedin": {
-   "tipo": "documento",
-   "document_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/ruta.pdf",
-   "title": "La primera ruta del día",
-   "commentary": "Un equipo de campo trabaja solo la mayor parte del día. Por eso sus hábitos pesan tanto.\n\nEstos cuatro cambian una jornada completa:\n\n• Salir con la lista hecha: a quién visitar, en qué orden y qué quedó pendiente.\n• Mirar antes de hablar: estante, precio y faltantes son el mejor argumento de venta.\n• Anotar en el momento: lo que se deja para la noche se olvida o se confunde.\n• Cerrar con un próximo paso: una fecha, un pedido o una llamada.\n\nGracias a quienes venden, visitan y entregan todos los días.\n\n¿Cuál de los cuatro le cuesta más a su equipo?\n\nwww.bi-devsolutions.com\n\n#EquiposDeCampo #GestiónComercial #Ventas #TFINSIGHT"
   }
  },
  {
@@ -119,6 +114,31 @@
    "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/consumo.mp4",
    "title": "Consumo masivo: el consumidor decide aquí",
    "commentary": "Su competencia bajó el precio el lunes. Si usted se entera el viernes, ya perdió una semana.\n\nEn consumo masivo, el precio, la presencia y la oferta de al lado cambian todos los días. TF-INSIGHT permite que el equipo los registre desde la tienda, con foto, y que usted compare su marca con la competencia cliente por cliente.\n\n¿Cuánto tarda en su empresa una alerta de precio en llegar a quien decide?\n\nwww.bi-devsolutions.com\n\n#ConsumoMasivo #TradeMarketing #Precios #TFINSIGHT"
+  }
+ },
+ {
+  "id": "2027-01-01-09",
+  "fecha": "2027-01-02",
+  "hora": "13:00",
+  "activo": true,
+  "titulo": "La primera ruta del día",
+  "instagram": {
+   "tipo": "carrusel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/ruta_1.jpg",
+    "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/ruta_2.jpg",
+    "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/ruta_3.jpg",
+    "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/ruta_4.jpg",
+    "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/ruta_5.jpg",
+    "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/ruta_6.jpg"
+   ],
+   "caption": "La primera ruta del día se gana antes de encender el motor.\n\nCuatro hábitos para salir mejor:\n\n1. Salga con la lista hecha.\n2. Mire antes de hablar.\n3. Anote en el momento.\n4. Cierre con un próximo paso.\n\nEtiquete a esa persona de su equipo que sale a la calle todos los días.\n\nReserve una demostración: www.bi-devsolutions.com\n\n#TFINSIGHT #EquiposDeCampo #Ventas #BIDEVSolutions #RepúblicaDominicana"
+  },
+  "linkedin": {
+   "tipo": "documento",
+   "document_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/ruta.pdf",
+   "title": "La primera ruta del día",
+   "commentary": "Un equipo de campo trabaja solo la mayor parte del día. Por eso sus hábitos pesan tanto.\n\nEstos cuatro cambian una jornada completa:\n\n• Salir con la lista hecha: a quién visitar, en qué orden y qué quedó pendiente.\n• Mirar antes de hablar: estante, precio y faltantes son el mejor argumento de venta.\n• Anotar en el momento: lo que se deja para la noche se olvida o se confunde.\n• Cerrar con un próximo paso: una fecha, un pedido o una llamada.\n\nGracias a quienes venden, visitan y entregan todos los días.\n\n¿Cuál de los cuatro le cuesta más a su equipo?\n\nwww.bi-devsolutions.com\n\n#EquiposDeCampo #GestiónComercial #Ventas #TFINSIGHT"
   }
  },
  {
