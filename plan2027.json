@@ -595,6 +595,26 @@
   }
  },
  {
+  "id": "2027-01-16-09",
+  "fecha": "2027-01-16",
+  "hora": "09:00",
+  "activo": true,
+  "titulo": "¿De qué lote salió este producto?",
+  "instagram": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-01-16.mp4",
+   "video_url_respaldo": "https://oantiguabidevsolutions.github.io/bidev-campana-medios/m2027/reel_2027-01-16.mp4",
+   "cover_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-01-16_portada.jpg",
+   "caption": "¿De qué lote salió este producto?\n\nSi la respuesta está en una libreta, va a tomar tiempo. Y cuando un cliente reclama, el tiempo es lo que falta.\n\nEn BI-DEV Solutions desarrollamos sistemas a la medida para registrar producción: lote, línea, responsable y control de calidad.\n\nEscríbanos y conversemos sobre su planta.\n\nwww.bi-devsolutions.com\n\n#DesarrolloDeSoftware #Producción #Calidad #BIDEVSolutions #RepúblicaDominicana"
+  },
+  "linkedin": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-01-16.mp4",
+   "title": "¿De qué lote salió este producto?",
+   "commentary": "Un cliente reporta un problema con un producto. ¿Cuánto tarda su empresa en saber de qué lote salió, quién lo produjo y a quién más se le vendió?\n\nCuando el registro vive en libretas, la respuesta toma horas o días. Cuando está en un sistema, se busca el número de lote y aparece.\n\nNo hace falta empezar con un proyecto enorme. Cuatro campos bien llenados ya cambian la conversación: lote, fecha, responsable y resultado de calidad.\n\n¿Cómo registra hoy su planta la producción?\n\nwww.bi-devsolutions.com\n\n#DesarrolloDeSoftware #Trazabilidad #Manufactura #BIDEVSolutions"
+  }
+ },
+ {
   "id": "2027-02-10-13",
   "fecha": "2027-01-16",
   "hora": "13:00",
@@ -615,6 +635,211 @@
    "document_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/errores.pdf",
    "title": "Tres errores al planificar rutas",
    "commentary": "Una ruta puede verse completa en papel y fallar en la calle. Estos tres errores suelen estar detrás:\n\n1. Copiar la semana anterior. Los clientes cambian, y conviene revisar quién compró, quién no y quién quedó pendiente.\n2. Olvidar el horario del cliente. Llegar a la hora del despacho es perder la visita.\n3. Dejar fuera a los clientes nuevos. Sin día ni zona asignada, dependen de que alguien se acuerde.\n\nTF-INSIGHT ayuda con los tres: rutas en borrador antes de publicar, motivo en cada visita omitida y lista de clientes sin visitar.\n\n¿Cuál ve con más frecuencia?\n\nwww.bi-devsolutions.com\n\n#GestiónComercial #Logística #EquiposDeCampo #TFINSIGHT"
+  }
+ },
+ {
+  "id": "2027-01-23-09",
+  "fecha": "2027-01-17",
+  "hora": "09:00",
+  "activo": true,
+  "titulo": "«Eso nunca llegó»",
+  "instagram": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-01-17.mp4",
+   "video_url_respaldo": "https://oantiguabidevsolutions.github.io/bidev-campana-medios/m2027/reel_2027-01-17.mp4",
+   "cover_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-01-17_portada.jpg",
+   "caption": "«Eso nunca llegó».\n\n¿Cuántas veces ha escuchado esa frase?\n\nEn el módulo Entregas de TF-INSIGHT, la foto del comprobante es obligatoria. Queda qué se entregó, a quién y cuándo.\n\nY la conversación cambia.\n\nReserve una demostración.\n\nwww.bi-devsolutions.com\n\n#Entregas #Distribución #TFINSIGHT #BIDEVSolutions #RepúblicaDominicana"
+  },
+  "linkedin": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-01-17.mp4",
+   "title": "«Eso nunca llegó»",
+   "commentary": "Cuando un cliente dice que algo no llegó, empieza una cadena conocida: llamar al chofer, buscar el conduce, revisar fotos en un grupo de mensajes.\n\nMientras tanto, la factura sigue sin cobrarse.\n\nEn TF-INSIGHT, quien entrega toma la foto del comprobante en el momento y el sistema guarda la fecha y la ubicación. La oficina la encuentra sin llamar a nadie.\n\n¿Cuánto tiempo le toma a su empresa encontrar un comprobante de hace dos meses?\n\nwww.bi-devsolutions.com\n\n#Logística #Distribución #CuentasPorCobrar #TFINSIGHT"
+  }
+ },
+ {
+  "id": "2027-01-18-18",
+  "fecha": "2027-01-17",
+  "hora": "13:00",
+  "activo": true,
+  "titulo": "¿Necesito un ERP para usar Power BI?",
+  "instagram": {
+   "tipo": "imagen",
+   "image_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/img_2027-01-17.jpg",
+   "caption": "¿Necesito un ERP para usar Power BI?\n\nNo. Puede empezar con lo que ya tiene:\n\n• Archivos de Excel\n• Su sistema de facturación\n• Hojas de Google\n\nLo importante es que los datos estén ordenados y que alguien sea responsable de actualizarlos.\n\nEscríbanos qué usa hoy y le decimos por dónde empezar.\n\nwww.bi-devsolutions.com\n\n#PowerBI #Excel #Datos #BIDEVSolutions #RepúblicaDominicana"
+  },
+  "linkedin": {
+   "tipo": "imagen",
+   "image_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/img_2027-01-17.jpg",
+   "commentary": "Es una de las preguntas que más se repiten: «Todavía no tengo ERP, ¿puedo usar Power BI?».\n\nSí. Power BI se conecta a archivos de Excel, a bases de datos, a hojas en la nube y a muchos sistemas de facturación.\n\nLo que sí necesita es orden: una fuente clara para cada dato, nombres consistentes y una persona responsable de actualizarla.\n\nEmpezar así tiene una ventaja: cuando llegue el ERP, la empresa ya sabrá qué quiere medir.\n\n¿Dónde viven hoy los datos de sus ventas?\n\nwww.bi-devsolutions.com\n\n#PowerBI #InteligenciaDeNegocios #PYMES #BIDEVSolutions"
+  }
+ },
+ {
+  "id": "2027-01-28-09",
+  "fecha": "2027-01-18",
+  "hora": "09:00",
+  "activo": true,
+  "titulo": "Presupuesto contra realidad",
+  "instagram": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-01-18.mp4",
+   "video_url_respaldo": "https://oantiguabidevsolutions.github.io/bidev-campana-medios/m2027/reel_2027-01-18.mp4",
+   "cover_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-01-18_portada.jpg",
+   "caption": "Su presupuesto era 100. Vendió 86.\n\n¿Dónde están los 14 que faltan?\n\nA veces el total esconde la respuesta: tres zonas cumplieron y dos se quedaron atrás.\n\nEn BI-DEV Solutions creamos Dashboards en Power BI que se lo muestran por zona, por vendedor y por producto.\n\n¿Cada cuánto compara usted presupuesto y ventas?\n\nwww.bi-devsolutions.com\n\n#PowerBI #Ventas #Presupuesto #BIDEVSolutions #RepúblicaDominicana"
+  },
+  "linkedin": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-01-18.mp4",
+   "title": "Presupuesto contra realidad",
+   "commentary": "Un 86 % de cumplimiento puede significar dos cosas muy distintas.\n\nPuede ser que todas las zonas estén un poco por debajo, y entonces conviene revisar la meta. O puede ser que tres hayan cumplido y dos estén en problemas, y entonces hay que ir a esas dos.\n\nEl total no lo dice. El detalle sí.\n\nPor eso un buen Dashboard empieza con el número general y permite bajar hasta la zona, el vendedor y el producto en la misma reunión.\n\n¿Con qué nivel de detalle revisa usted su cumplimiento?\n\nwww.bi-devsolutions.com\n\n#PowerBI #InteligenciaDeNegocios #GestiónComercial #BIDEVSolutions"
+  }
+ },
+ {
+  "id": "2027-02-08-13",
+  "fecha": "2027-01-18",
+  "hora": "13:00",
+  "activo": true,
+  "titulo": "8:10 a. m. ¿Ya arrancó su equipo?",
+  "instagram": {
+   "tipo": "imagen",
+   "image_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/img_2027-01-18.jpg",
+   "caption": "8:10 a. m. ¿Ya arrancó su equipo?\n\nEn el panel de TF-INSIGHT, el supervisor ve quién inició su jornada, quién falta y cuántas visitas lleva cada uno.\n\nDiez minutos en la mañana y el día empieza con información.\n\nReserve una demostración.\n\nwww.bi-devsolutions.com\n\n#Supervisión #EquiposDeCampo #TFINSIGHT #BIDEVSolutions #RepúblicaDominicana"
+  },
+  "linkedin": {
+   "tipo": "imagen",
+   "image_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/img_2027-01-18.jpg",
+   "commentary": "Los primeros diez minutos del supervisor definen el resto del día.\n\nTres cosas que conviene mirar, en este orden:\n\n1. Quién ya inició su jornada y quién no.\n2. Cuántas visitas tiene planificadas cada persona.\n3. Qué clientes quedaron pendientes de ayer.\n\nCon eso, la primera llamada del día es para ayudar a quien lo necesita.\n\nEn TF-INSIGHT, las tres están en el mismo panel.\n\n¿Qué es lo primero que revisa usted cada mañana?\n\nwww.bi-devsolutions.com\n\n#Liderazgo #GestiónComercial #EquiposDeCampo #TFINSIGHT"
+  }
+ },
+ {
+  "id": "2027-01-19-09",
+  "fecha": "2027-01-19",
+  "hora": "09:00",
+  "activo": true,
+  "titulo": "¿Quién está más cerca del cliente?",
+  "instagram": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-01-19.mp4",
+   "video_url_respaldo": "https://oantiguabidevsolutions.github.io/bidev-campana-medios/m2027/reel_2027-01-19.mp4",
+   "cover_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-01-19_portada.jpg",
+   "caption": "Un cliente llama con una urgencia. ¿Quién está más cerca?\n\nSin información, el supervisor llama uno por uno. Con TF-INSIGHT, abre el mapa del equipo en jornada, ve la última posición de cada quien y llama a la persona indicada.\n\nReserve una demostración.\n\nwww.bi-devsolutions.com\n\n#EquiposDeCampo #Supervisión #TFINSIGHT #BIDEVSolutions #RepúblicaDominicana"
+  },
+  "linkedin": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-01-19.mp4",
+   "title": "¿Quién está más cerca del cliente?",
+   "commentary": "Una urgencia de un cliente se atiende mejor cuando el supervisor sabe dónde está su equipo.\n\nEl mapa de TF-INSIGHT muestra la última posición de quienes tienen la jornada abierta. Sirve para coordinar apoyo, responder una urgencia y repartir mejor el día.\n\nUna recomendación al implementarlo: explíquele al equipo para qué se usa y que solo funciona durante la jornada. La confianza también se planifica.\n\n¿Cómo decide hoy a quién enviar cuando un cliente llama?\n\nwww.bi-devsolutions.com\n\n#EquiposDeCampo #ServicioAlCliente #GestiónComercial #TFINSIGHT"
+  }
+ },
+ {
+  "id": "2027-01-18-13",
+  "fecha": "2027-01-19",
+  "hora": "13:00",
+  "activo": true,
+  "titulo": "Una tarea clara se termina",
+  "instagram": {
+   "tipo": "imagen",
+   "image_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/img_2027-01-19.jpg",
+   "caption": "«Ver lo del reporte».\n\n¿Quién? ¿Qué? ¿Para cuándo?\n\nUna tarea clara tiene cuatro partes:\n\n1. Un verbo: enviar, revisar, llamar.\n2. Un responsable, con nombre.\n3. Una fecha.\n4. Cómo se sabe que terminó.\n\nRevise su lista de hoy y reescriba una. ¿Cómo quedó?\n\nwww.bi-devsolutions.com\n\n#ManejoDeProyectos #Productividad #BIDEVSolutions #RepúblicaDominicana"
+  },
+  "linkedin": {
+   "tipo": "imagen",
+   "image_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/img_2027-01-19.jpg",
+   "commentary": "Muchas tareas atrasadas nunca estuvieron claras.\n\n«Ver lo del reporte» puede significar revisarlo, corregirlo, enviarlo o rehacerlo. Cada persona entiende una cosa distinta.\n\nCompare con esta: «Enviar el reporte de ventas a gerencia. Carmen, viernes, 4:00 p. m.».\n\nUn verbo, un responsable, una fecha y un resultado que se puede comprobar. Escribirla toma medio minuto más y evita una reunión.\n\n¿Cuál es la tarea más confusa que le han asignado?\n\nwww.bi-devsolutions.com\n\n#GestiónDeProyectos #Productividad #TrabajoEnEquipo #BIDEVSolutions"
+  }
+ },
+ {
+  "id": "2027-01-20-09",
+  "fecha": "2027-01-20",
+  "hora": "09:00",
+  "activo": true,
+  "titulo": "¿Quién puede ver su nómina?",
+  "instagram": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-01-20.mp4",
+   "video_url_respaldo": "https://oantiguabidevsolutions.github.io/bidev-campana-medios/m2027/reel_2027-01-20.mp4",
+   "cover_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-01-20_portada.jpg",
+   "caption": "¿Quién puede ver su nómina? ¿Sus precios? ¿Sus clientes?\n\nSi no está seguro, empiece por ahí.\n\nHaga esta prueba hoy: escoja un archivo importante y revise con cuántas personas está compartido.\n\nEn BI-DEV Solutions le ayudamos a ordenar accesos, permisos y copias de seguridad.\n\nwww.bi-devsolutions.com\n\n#SeguridadDeDatos #AsesoríaTecnológica #BIDEVSolutions #RepúblicaDominicana"
+  },
+  "linkedin": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-01-20.mp4",
+   "title": "¿Quién puede ver su nómina?",
+   "commentary": "Muchas empresas cuidan la puerta de la oficina y dejan abiertas las carpetas.\n\nTres revisiones que puede hacer esta semana:\n\n1. Accesos: ¿quién entra a la información de nómina, precios y clientes?\n2. Salidas: ¿las personas que ya no trabajan con usted conservan algún usuario activo?\n3. Copias: ¿cuándo fue la última vez que alguien probó restaurar un respaldo?\n\nLa tercera suele ser la más incómoda.\n\n¿Cuál de las tres le preocupa más?\n\nwww.bi-devsolutions.com\n\n#SeguridadDeLaInformación #AsesoríaTecnológica #Datos #BIDEVSolutions"
+  }
+ },
+ {
+  "id": "2027-01-25-13",
+  "fecha": "2027-01-20",
+  "hora": "13:00",
+  "activo": true,
+  "titulo": "El pedido sale en la misma visita",
+  "instagram": {
+   "tipo": "imagen",
+   "image_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/img_2027-01-20.jpg",
+   "caption": "El pedido sale en la misma visita.\n\nCon el módulo Órdenes sugeridas de TF-INSIGHT, el vendedor registra producto, cantidad y observaciones delante del cliente, y la orden llega a la oficina.\n\nSin papelitos y sin volver a digitar.\n\nReserve una demostración.\n\nwww.bi-devsolutions.com\n\n#Ventas #Pedidos #TFINSIGHT #BIDEVSolutions #RepúblicaDominicana"
+  },
+  "linkedin": {
+   "tipo": "imagen",
+   "image_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/img_2027-01-20.jpg",
+   "commentary": "Entre la visita y el almacén, un pedido puede pasar por una libreta, una foto, un mensaje y una hoja de Excel. Cada paso es una oportunidad de equivocarse.\n\nUna orden completa necesita cuatro datos: producto, cantidad, total y observaciones. Lo mejor es confirmarlos con el cliente presente.\n\nEso permite el módulo Órdenes sugeridas de TF-INSIGHT: la orden se registra en la visita y queda numerada.\n\n¿Cuántas veces se copia un pedido en su empresa antes de despacharlo?\n\nwww.bi-devsolutions.com\n\n#Ventas #Distribución #GestiónComercial #TFINSIGHT"
+  }
+ },
+ {
+  "id": "2027-01-21-09",
+  "fecha": "2027-01-21",
+  "hora": "09:00",
+  "activo": true,
+  "titulo": "Feliz día de la Altagracia",
+  "instagram": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-01-21.mp4",
+   "video_url_respaldo": "https://oantiguabidevsolutions.github.io/bidev-campana-medios/m2027/reel_2027-01-21.mp4",
+   "cover_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-01-21_portada.jpg",
+   "caption": "Hoy muchos caminos llevan a Higüey.\n\nGracias a quienes salen a la calle todo el año, con fe y con trabajo.\n\nFeliz día de la Altagracia. Le desea BI-DEV Solutions.\n\n#DíaDeLaAltagracia #Altagracia #Higüey #RepúblicaDominicana"
+  },
+  "linkedin": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-01-21.mp4",
+   "title": "Feliz día de la Altagracia",
+   "commentary": "Hoy muchos caminos llevan a Higüey.\n\nEs también un buen día para agradecer a quienes recorren el país todo el año: quienes venden, visitan, entregan y atienden.\n\nCon fe y con trabajo.\n\nFeliz día de la Altagracia. Les desea BI-DEV Solutions.\n\n#DíaDeLaAltagracia #RepúblicaDominicana #BIDEVSolutions"
+  }
+ },
+ {
+  "id": "2027-01-22-09",
+  "fecha": "2027-01-22",
+  "hora": "09:00",
+  "activo": true,
+  "titulo": "Vendió, entregó, facturó. ¿Y cobró?",
+  "instagram": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-01-22.mp4",
+   "video_url_respaldo": "https://oantiguabidevsolutions.github.io/bidev-campana-medios/m2027/reel_2027-01-22.mp4",
+   "cover_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-01-22_portada.jpg",
+   "caption": "Vendió. Entregó. Facturó. ¿Y cobró?\n\nTres preguntas que su Dashboard debe responder:\n\n1. ¿Quién debe?\n2. ¿Cuánto?\n3. ¿Desde cuándo?\n\nLa tercera es la que dice a quién llamar primero.\n\nEn BI-DEV Solutions lo construimos en Power BI con sus propios datos.\n\nwww.bi-devsolutions.com\n\n#CuentasPorCobrar #PowerBI #Finanzas #BIDEVSolutions #RepúblicaDominicana"
+  },
+  "linkedin": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-01-22.mp4",
+   "title": "Vendió, entregó, facturó. ¿Y cobró?",
+   "commentary": "Una venta termina cuando el dinero entra. Hasta ese momento, es una promesa.\n\nLa antigüedad de saldos ordena esas promesas: de 0 a 30 días, de 31 a 60, de 61 a 90 y más de 90. Mientras más a la derecha, más difícil es cobrar.\n\nVista por cliente y por vendedor, la lista se convierte en un plan de llamadas para el lunes.\n\n¿Qué parte de sus cuentas por cobrar tiene más de 60 días?\n\nwww.bi-devsolutions.com\n\n#CuentasPorCobrar #FlujoDeCaja #PowerBI #BIDEVSolutions"
+  }
+ },
+ {
+  "id": "2027-01-15-13",
+  "fecha": "2027-01-22",
+  "hora": "13:00",
+  "activo": true,
+  "titulo": "Su cliente también cumple años",
+  "instagram": {
+   "tipo": "imagen",
+   "image_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/img_2027-01-22.jpg",
+   "caption": "Su cliente también cumple años. ¿Alguien de su equipo lo sabe?\n\nEl módulo Cumpleaños de TF-INSIGHT le avisa quién cumple hoy y quién cumple en los próximos días.\n\nUna llamada a tiempo se recuerda más que un descuento.\n\n¿Cuál fue el último cliente al que felicitó?\n\nwww.bi-devsolutions.com\n\n#RelacionesComerciales #Clientes #TFINSIGHT #BIDEVSolutions #RepúblicaDominicana"
+  },
+  "linkedin": {
+   "tipo": "imagen",
+   "image_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/img_2027-01-22.jpg",
+   "commentary": "Las relaciones comerciales se construyen con detalles pequeños y constantes.\n\nFelicitar a la encargada de compras en su cumpleaños no cierra una venta ese día. Sí dice algo: que para su empresa ella es una persona y no solo un código de cliente.\n\nEl problema es acordarse, sobre todo cuando un vendedor atiende cien contactos. TF-INSIGHT muestra los cumpleaños del día y los que vienen, para que nadie dependa de la memoria.\n\n¿Qué detalle de un suplidor recuerda usted con cariño?\n\nwww.bi-devsolutions.com\n\n#RelacionesComerciales #Ventas #ServicioAlCliente #TFINSIGHT"
   }
  }
 ]
