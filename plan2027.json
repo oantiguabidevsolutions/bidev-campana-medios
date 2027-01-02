@@ -256,6 +256,46 @@
   }
  },
  {
+  "id": "2027-02-05-09",
+  "fecha": "2027-01-07",
+  "hora": "09:00",
+  "activo": true,
+  "titulo": "Le cotizaron 5,000. Va a pagar 11,000",
+  "instagram": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-02-17.mp4",
+   "video_url_respaldo": "https://oantiguabidevsolutions.github.io/bidev-campana-medios/m2027/reel_2027-02-17.mp4",
+   "cover_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-02-17_portada.jpg",
+   "caption": "Le cotizaron US$ 5,000.\nVa a pagar US$ 11,000.\n\nImplementación: 3,000. Capacitación: 1,200. Soporte: 1,800.\n\nNada de eso estaba en la primera página.\n\nGuarde este video antes de firmar su próximo software. ¿Ya tiene una cotización? Escríbanos «COSTO» por mensaje y la revisamos con usted.\n\nCifras de ejemplo.\n\nwww.bi-devsolutions.com\n\n#Software #Negocios #AsesoríaTecnológica #BIDEVSolutions #Latinoamérica"
+  },
+  "linkedin": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-02-17.mp4",
+   "title": "Le cotizaron 5,000. Va a pagar 11,000",
+   "commentary": "La cotización decía US$ 5,000. El primer año costó US$ 11,000.\n\nAsí se llega, en un ejemplo muy común:\n\n• Licencia: US$ 5,000\n• Implementación: US$ 3,000\n• Capacitación: US$ 1,200\n• Soporte: US$ 1,800\n\nNadie mintió. Simplemente, nadie preguntó.\n\nAntes de firmar, pida una sola cifra por escrito: el costo total del primer año y el del segundo. Un proveedor serio se la da sin molestarse.\n\nY aplíquenos la misma regla a nosotros.\n\n¿Cuál fue el costo que más le sorprendió en su último sistema?\n\nwww.bi-devsolutions.com\n\n#TransformaciónDigital #Software #Finanzas #BIDEVSolutions"
+  }
+ },
+ {
+  "id": "2027-02-12-18",
+  "fecha": "2027-01-08",
+  "hora": "09:00",
+  "activo": true,
+  "titulo": "Deje de ver vehículos. Empiece a ver ventas",
+  "instagram": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-02-16.mp4",
+   "video_url_respaldo": "https://oantiguabidevsolutions.github.io/bidev-campana-medios/m2027/reel_2027-02-16.mp4",
+   "cover_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-02-16_portada.jpg",
+   "caption": "Paga gasolina. Paga sueldos. Paga GPS.\n\nY al final del día, lo único que ve es un punto en el mapa.\n\n¿A quién visitó? ¿Qué vendió? ¿Qué quedó pendiente?\n\nAhí está su dinero. TF-INSIGHT se lo muestra, visita por visita.\n\nEscríbanos «RUTA» por mensaje y pida su demostración.\n\nwww.bi-devsolutions.com\n\n#EquiposDeCampo #GPS #TFINSIGHT #BIDEVSolutions #Latinoamérica"
+  },
+  "linkedin": {
+   "tipo": "video",
+   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-02-16.mp4",
+   "title": "Deje de ver vehículos. Empiece a ver ventas",
+   "commentary": "«Ya tenemos GPS».\n\nMuy bien. ¿Y cuánto vendió ese vehículo hoy?\n\nUn vendedor en la calle puede costar US$ 1,500 al mes, entre sueldo, combustible y teléfono. Con diez, son US$ 15,000 mensuales.\n\nEl GPS confirma que se movieron. No le dice con quién hablaron, qué pidió el cliente ni qué se le prometió.\n\nTF-INSIGHT responde esa parte, porque el equipo la registra durante la visita. No sustituye a su GPS. Le pone la venta al lado.\n\nSi invierte US$ 15,000 al mes en la calle, ¿qué le gustaría ver a cambio?\n\nCifras de ejemplo.\n\nwww.bi-devsolutions.com\n\n#GestiónComercial #EquiposDeCampo #Distribución #TFINSIGHT"
+  }
+ },
+ {
   "id": "2027-01-10-09",
   "fecha": "2027-01-09",
   "hora": "09:00",
@@ -1634,26 +1674,6 @@
   }
  },
  {
-  "id": "2027-02-12-18",
-  "fecha": "2027-02-16",
-  "hora": "09:00",
-  "activo": true,
-  "titulo": "Deje de ver vehículos. Empiece a ver ventas",
-  "instagram": {
-   "tipo": "video",
-   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-02-16.mp4",
-   "video_url_respaldo": "https://oantiguabidevsolutions.github.io/bidev-campana-medios/m2027/reel_2027-02-16.mp4",
-   "cover_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-02-16_portada.jpg",
-   "caption": "Paga gasolina. Paga sueldos. Paga GPS.\n\nY al final del día, lo único que ve es un punto en el mapa.\n\n¿A quién visitó? ¿Qué vendió? ¿Qué quedó pendiente?\n\nAhí está su dinero. TF-INSIGHT se lo muestra, visita por visita.\n\nEscríbanos «RUTA» por mensaje y pida su demostración.\n\nwww.bi-devsolutions.com\n\n#EquiposDeCampo #GPS #TFINSIGHT #BIDEVSolutions #Latinoamérica"
-  },
-  "linkedin": {
-   "tipo": "video",
-   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-02-16.mp4",
-   "title": "Deje de ver vehículos. Empiece a ver ventas",
-   "commentary": "«Ya tenemos GPS».\n\nMuy bien. ¿Y cuánto vendió ese vehículo hoy?\n\nUn vendedor en la calle puede costar US$ 1,500 al mes, entre sueldo, combustible y teléfono. Con diez, son US$ 15,000 mensuales.\n\nEl GPS confirma que se movieron. No le dice con quién hablaron, qué pidió el cliente ni qué se le prometió.\n\nTF-INSIGHT responde esa parte, porque el equipo la registra durante la visita. No sustituye a su GPS. Le pone la venta al lado.\n\nSi invierte US$ 15,000 al mes en la calle, ¿qué le gustaría ver a cambio?\n\nCifras de ejemplo.\n\nwww.bi-devsolutions.com\n\n#GestiónComercial #EquiposDeCampo #Distribución #TFINSIGHT"
-  }
- },
- {
   "id": "2027-02-15-13",
   "fecha": "2027-02-16",
   "hora": "13:00",
@@ -1668,26 +1688,6 @@
    "tipo": "imagen",
    "image_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/img_2027-02-16.jpg",
    "commentary": "Un equipo ocupado y una empresa sin cobrar pueden ser la misma empresa.\n\nPiense en cinco proyectos de US$ 4,000, todos al 80 %. Hay US$ 16,000 de trabajo hecho y, si se cobra al entregar, cero facturado.\n\nCon una pared y tres columnas se ve enseguida: por hacer, en curso y terminado.\n\nDos reglas:\n\n1. Límite en la columna del medio. Tres tareas, no doce.\n2. Antes de empezar algo nuevo, se pregunta qué falta para terminar lo anterior.\n\nNo hace falta comprar nada para probarlo esta semana.\n\n¿Cuánto dinero tiene usted al 80 %?\n\nCifras de ejemplo.\n\nwww.bi-devsolutions.com\n\n#Kanban #GestiónDeProyectos #FlujoDeCaja #BIDEVSolutions"
-  }
- },
- {
-  "id": "2027-02-05-09",
-  "fecha": "2027-02-17",
-  "hora": "09:00",
-  "activo": true,
-  "titulo": "Le cotizaron 5,000. Va a pagar 11,000",
-  "instagram": {
-   "tipo": "video",
-   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-02-17.mp4",
-   "video_url_respaldo": "https://oantiguabidevsolutions.github.io/bidev-campana-medios/m2027/reel_2027-02-17.mp4",
-   "cover_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-02-17_portada.jpg",
-   "caption": "Le cotizaron US$ 5,000.\nVa a pagar US$ 11,000.\n\nImplementación: 3,000. Capacitación: 1,200. Soporte: 1,800.\n\nNada de eso estaba en la primera página.\n\nGuarde este video antes de firmar su próximo software. ¿Ya tiene una cotización? Escríbanos «COSTO» por mensaje y la revisamos con usted.\n\nCifras de ejemplo.\n\nwww.bi-devsolutions.com\n\n#Software #Negocios #AsesoríaTecnológica #BIDEVSolutions #Latinoamérica"
-  },
-  "linkedin": {
-   "tipo": "video",
-   "video_url": "https://raw.githubusercontent.com/oantiguabidevsolutions/bidev-campana-medios/main/m2027/reel_2027-02-17.mp4",
-   "title": "Le cotizaron 5,000. Va a pagar 11,000",
-   "commentary": "La cotización decía US$ 5,000. El primer año costó US$ 11,000.\n\nAsí se llega, en un ejemplo muy común:\n\n• Licencia: US$ 5,000\n• Implementación: US$ 3,000\n• Capacitación: US$ 1,200\n• Soporte: US$ 1,800\n\nNadie mintió. Simplemente, nadie preguntó.\n\nAntes de firmar, pida una sola cifra por escrito: el costo total del primer año y el del segundo. Un proveedor serio se la da sin molestarse.\n\nY aplíquenos la misma regla a nosotros.\n\n¿Cuál fue el costo que más le sorprendió en su último sistema?\n\nwww.bi-devsolutions.com\n\n#TransformaciónDigital #Software #Finanzas #BIDEVSolutions"
   }
  },
  {
